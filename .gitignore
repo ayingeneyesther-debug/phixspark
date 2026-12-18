@@ -1,0 +1,27 @@
+﻿# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local AI models
+models/
+
+# Generated data and videos
+data/
+dist/
+coverage/
+*.log
+*.mp4
+*.wav
+
+# Temporary archives
+*.zip
+
+# Operating system
+.DS_Store
+Thumbs.db

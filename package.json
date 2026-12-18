@@ -1,0 +1,25 @@
+{
+  "name": "phixspark-video-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent video planning, generation-orchestration and assembly engine for PHIXSPARK AI.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "scripts": {
+    "doctor": "tsx src/cli/doctor.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/run-tests.mjs",
+    "check": "npm run typecheck && npm run test",
+    "plan": "tsx src/cli/plan.ts"
+  },
+  "dependencies": {
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.3",
+    "tsx": "^4.23.12",
+    "typescript": "^6.0.3"
+  }
+}
